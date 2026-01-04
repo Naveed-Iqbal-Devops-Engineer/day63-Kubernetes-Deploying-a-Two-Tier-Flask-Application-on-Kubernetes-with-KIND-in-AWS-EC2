@@ -1,0 +1,28 @@
+Forwarding from 0.0.0.0:5000 -> 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Forwarding from 127.0.0.1:3306 -> 3306
+Forwarding from [::1]:3306 -> 3306
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+E0104 16:33:36.237517   14111 portforward.go:424] "Unhandled Error" err="an error occurred forwarding 5000 -> 5000: error forwarding port 5000 to pod b360595d46d637987d8fc287e20e1993992b5ce6bff2a8e4f430902fc15de490, uid : failed to find sandbox \"b360595d46d637987d8fc287e20e1993992b5ce6bff2a8e4f430902fc15de490\" in store: not found"
+E0104 16:33:36.237523   14111 portforward.go:424] "Unhandled Error" err="an error occurred forwarding 5000 -> 5000: error forwarding port 5000 to pod b360595d46d637987d8fc287e20e1993992b5ce6bff2a8e4f430902fc15de490, uid : failed to find sandbox \"b360595d46d637987d8fc287e20e1993992b5ce6bff2a8e4f430902fc15de490\" in store: not found"
+error: lost connection to pod
+Handling connection for 3306
+Handling connection for 3306
+E0104 16:33:38.454122   14235 portforward.go:424] "Unhandled Error" err="an error occurred forwarding 3306 -> 3306: error forwarding port 3306 to pod 1357fbee65125af042152cff404d4e234e9b02383441b27d4a7611da41e64b6a, uid : failed to find sandbox \"1357fbee65125af042152cff404d4e234e9b02383441b27d4a7611da41e64b6a\" in store: not found"
+E0104 16:33:38.454551   14235 portforward.go:424] "Unhandled Error" err="an error occurred forwarding 3306 -> 3306: error forwarding port 3306 to pod 1357fbee65125af042152cff404d4e234e9b02383441b27d4a7611da41e64b6a, uid : failed to find sandbox \"1357fbee65125af042152cff404d4e234e9b02383441b27d4a7611da41e64b6a\" in store: not found"
+error: lost connection to pod
